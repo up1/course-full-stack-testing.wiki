@@ -1,1 +1,4 @@
-Welcome to the course-full-stack-testing wiki!
+## List of workshop
+* Contract testing with Pact
+  * https://github.com/up1/demo-js-contract-test
+
