@@ -11,4 +11,6 @@
   * https://github.com/up1/course-contract-testing
     * Component testing
     * Contract testing
+## Past workshop
+* [2024/10/16-17](https://github.com/up1/demo-testing-20241016)
 
