@@ -1,6 +1,7 @@
 ## List of workshop
 * Main workshop
   * https://github.com/up1/workshop-full-stack-testing
+    * React + NodeJS + MySQL
   * https://github.com/up1/workshop-full-stack-testing-with-javascript
     * React + NodeJS + TypeScript + Prisma + Postgres
 * Playwright workshop
