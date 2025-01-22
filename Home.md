@@ -1,5 +1,9 @@
 ## List of workshop
 * Main workshop
+  * https://github.com/up1/workshop-testing-with-js-stack
+    * VueJS
+    * NodeJS
+    * Database :: MSSQL Server
   * https://github.com/up1/workshop-full-stack-testing
     * React + NodeJS + MySQL
   * https://github.com/up1/workshop-full-stack-testing-with-javascript
