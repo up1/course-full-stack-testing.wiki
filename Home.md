@@ -18,6 +18,8 @@
   * https://github.com/up1/course-contract-testing
     * Component testing
     * Contract testing
+* Manage dependencies (API and Database)
+  * https://github.com/up1/workshop-manage-dependencies
 ## Past workshop
 * [2024/10/16-17](https://github.com/up1/demo-testing-20241016)
 * [2024/12/25-26](https://github.com/up1/demo-testing-20241225)
