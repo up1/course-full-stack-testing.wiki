@@ -12,6 +12,12 @@
   * https://github.com/up1/demo-playwright
   * https://github.com/up1/workshop-playwright
 * Contract testing with Pact
+  * https://github.com/up1/workshop-contract-testing-2025
+    * Provider
+    * Consumer A from API
+      * PactJS
+    * Consumer B from Web UI
+      * Cypress
   * https://github.com/up1/demo-js-contract-test
     * Playwright
     * Contract testing
