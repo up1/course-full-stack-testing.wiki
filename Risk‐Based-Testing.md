@@ -19,4 +19,24 @@
 * BR3: รหัสผ่านต้องมีความปลอดภัย (อย่างน้อย 8 ตัว มีตัวเลข+อักษรพิเศษ)
 * BR4: ข้อมูลต้องเข้ารหัสก่อนบันทึก
 
+### Step 2 :: วิเคราะห์ความเสี่ยงของแต่ละ Requirement
 
+Business Requirement | ความเสี่ยง | Impact | Likelihood | Risk Level
+-- | -- | -- | -- | --
+BR1 | ระบบไม่ตรวจสอบรูปแบบอีเมล → สมัครไม่ได้ | Medium | High | High
+BR2 | ระบบอนุญาตอีเมลซ้ำ → เกิดปัญหาข้อมูลซ้อนทับ | High | Medium | High
+BR3 | รหัสผ่านไม่ผ่าน validation → เสี่ยงโดน brute-force | Very High | Medium | Very High
+BR4 | ข้อมูลบันทึกแบบ plain text | Critical | Low | Very High
+
+### Step 3 :: จัดลำดับความสำคัญของการทดสอบ (Test Prioritization)
+* เริ่มจาก Requirement ที่มีความเสี่ยงสูงสุด
+* ถ้าทรัพยากรจำกัด → ให้ทดสอบเฉพาะฟีเจอร์ที่มีความเสี่ยงระดับ High ขึ้นไปก่อน
+
+### Step 4 :: ออกแบบ Test Cases ตาม Business Risk
+
+Test Case | เชื่อมกับ BR | ความเสี่ยง | ประเภท
+-- | -- | -- | --
+ตรวจสอบรูปแบบอีเมลที่ไม่ถูกต้อง | BR1 | High | Functional
+ตรวจสอบการสมัครด้วยอีเมลที่มีอยู่แล้ว | BR2 | High | Business Rule
+ตรวจสอบ validation ความซับซ้อนของรหัสผ่าน | BR3 | Very High | Security
+ตรวจสอบว่า DB เก็บรหัสผ่านในรูปแบบ Hash | BR4 | Very High | Data Security
