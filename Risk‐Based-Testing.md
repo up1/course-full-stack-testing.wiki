@@ -2,6 +2,11 @@
 
 ## 1. Risk-Based Testing + Business Requirements
 
+**Teams**
+* Business
+* Tester/QA
+* Developer
+
 **Business Requirements คือสิ่งที่ระบบจะต้องมีหรือทำเพื่อสนับสนุนเป้าหมายทางธุรกิจ เช่น**
 * ผู้ใช้ต้องสามารถลงทะเบียนด้วยอีเมลได้
 * ข้อมูลผู้ใช้ต้องถูกเก็บอย่างปลอดภัยตาม PDPA
