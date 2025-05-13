@@ -88,3 +88,20 @@ Database | Schema ไม่ enforce unique constraint | High | Low | Medium
 ### Step 2 :: ใช้ Risk Matrix เพื่อวิเคราะห์ลำดับความสำคัญ
 
 ### Step 3 :: ออกแบบ Test Cases ตามความเสี่ยง
+
+1. เขียน Test Case โดยเรียงตามความเสี่ยง
+1. กำหนดชนิดของการทดสอบ
+   * Functional (เช่น กรอกข้อมูลผิด)
+   * Security (รหัสผ่านไม่ได้เข้ารหัส)
+   * Performance (API หน่วง)
+   * Database Constraint (duplicate)
+
+**ตัวอย่าง Test Cases**
+
+Priority | Test Case | Component | ประเภท
+-- | -- | -- | --
+High | กรอกอีเมลผิด format แล้วระบบไม่แจ้งเตือน | Frontend | Functional
+Very High | ตรวจสอบว่ารหัสผ่านถูกเข้ารหัสก่อนบันทึก | Backend | Security
+High | ตรวจสอบการป้องกันการใช้ email ซ้ำ | Backend + DB | Business Rule
+Medium | ส่งคำขอซ้ำแบบเร็ว ๆ เพื่อดูว่า API handle ได้หรือไม่ | Backend | Load/Robustness
+Low | กรอกชื่อที่มีความยาวเกิน 100 ตัวอักษร | Frontend | Edge Case
