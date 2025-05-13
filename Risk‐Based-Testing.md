@@ -1,4 +1,6 @@
 # Example of Risk-Based Testing
+* Level 1 :: Business requirement 
+* Level 2 :: Software architecture
 
 ## 1. Risk-Based Testing + Business Requirements
 
