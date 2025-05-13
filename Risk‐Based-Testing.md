@@ -84,3 +84,7 @@ Frontend | ผู้ใช้กรอกอีเมลไม่ถูกต้
 Backend | API รับข้อมูลซ้ำซ้อน (Duplicate Email) | High | Medium | High
 Backend | ไม่มีการเข้ารหัสรหัสผ่านก่อนเก็บ | Very High | Medium | Very High
 Database | Schema ไม่ enforce unique constraint | High | Low | Medium
+
+### Step 2 :: ใช้ Risk Matrix เพื่อวิเคราะห์ลำดับความสำคัญ
+
+### Step 3 :: ออกแบบ Test Cases ตามความเสี่ยง
