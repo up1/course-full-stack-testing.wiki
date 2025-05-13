@@ -105,3 +105,14 @@ Very High | ตรวจสอบว่ารหัสผ่านถูกเ�
 High | ตรวจสอบการป้องกันการใช้ email ซ้ำ | Backend + DB | Business Rule
 Medium | ส่งคำขอซ้ำแบบเร็ว ๆ เพื่อดูว่า API handle ได้หรือไม่ | Backend | Load/Robustness
 Low | กรอกชื่อที่มีความยาวเกิน 100 ตัวอักษร | Frontend | Edge Case
+
+
+**List of tools**
+
+Section | Tools
+-- | --
+Frontend Test | Cypress, Playwright, Robot Framework
+API Test | Postman, REST Assured
+Database Test | SQL script, Database management tools, Data migration tools
+Risk Mapping | Google Sheets, Miro, Excel, Test management tools
+
