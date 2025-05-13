@@ -45,3 +45,42 @@ Test Case | เชื่อมกับ BR | ความเสี่ยง | �
 ตรวจสอบการสมัครด้วยอีเมลที่มีอยู่แล้ว | BR2 | High | Business Rule
 ตรวจสอบ validation ความซับซ้อนของรหัสผ่าน | BR3 | Very High | Security
 ตรวจสอบว่า DB เก็บรหัสผ่านในรูปแบบ Hash | BR4 | Very High | Data Security
+
+
+## 2. Risk-Based Testing + Software Architecture
+
+**Teams**
+* Business
+* Architect
+* Tester/QA
+* Developer
+
+**Feature ที่ทดสอบ**
+* ระบบลงทะเบียนผู้ใช้งาน (Register)
+
+**Architecture**
+* Frontend: ฟอร์มลงทะเบียน (ชื่อ, อีเมล, รหัสผ่าน ฯลฯ)
+* Backend with REST API: รับข้อมูล ตรวจสอบ และบันทึกข้อมูลผู้ใช้
+* Database: จัดเก็บข้อมูลผู้ใช้ใหม่
+
+**Risk-Based Testing จะเข้ามาช่วยวิเคราะห์ว่า**
+* หาก feature เหล่านี้มีข้อผิดพลาด จะส่งผลอย่างไรต่อธุรกิจ ?
+* ความน่าจะเป็นที่ข้อผิดพลาดจะเกิดขึ้นคือเท่าใด ?
+* ควรทดสอบจุดไหนก่อนเป็นลำดับแรก ?
+* ประยุกต์ใช้การประเมินความเสี่ยงกับระบบที่มีสถาปัตยกรรมจริง
+
+### Step 1 :: วิเคราะห์ความเสี่ยง (Risk Identification & Assessment)
+
+**แยก Component ใน Feature Register**
+* Frontend: การป้อนข้อมูล (Input Validation)
+* Backend: REST API /register (Business Logic, Error Handling)
+* Database: การบันทึกข้อมูล, ความสอดคล้องของ schema
+
+**ระบุความเสี่ยงของแต่ละจุด เช่น**
+
+Component | ความเสี่ยง | Impact | Likelihood | Risk Score
+-- | -- | -- | -- | --
+Frontend | ผู้ใช้กรอกอีเมลไม่ถูกต้อง แต่ระบบไม่แจ้งเตือน | Medium | High | High
+Backend | API รับข้อมูลซ้ำซ้อน (Duplicate Email) | High | Medium | High
+Backend | ไม่มีการเข้ารหัสรหัสผ่านก่อนเก็บ | Very High | Medium | Very High
+Database | Schema ไม่ enforce unique constraint | High | Low | Medium
