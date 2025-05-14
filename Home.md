@@ -8,6 +8,12 @@
     * React + NodeJS + MySQL
   * https://github.com/up1/workshop-full-stack-testing-with-javascript
     * React + NodeJS + TypeScript + Prisma + Postgres
+  * [Demo with Register workshop](https://github.com/up1/workshop-testing-register)
+    * API with Postman
+    * WEB UI with Playwright and Robot Framework
+    * Mobile apps with Appium
+      * Android
+      * iOS
 * Playwright workshop
   * https://github.com/up1/demo-playwright
   * https://github.com/up1/workshop-playwright
