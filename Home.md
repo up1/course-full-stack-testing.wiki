@@ -1,5 +1,7 @@
 ## List of workshop
 * Main workshop
+  * Workshop 2025/07
+    * https://github.com/up1/workshop-js-testing-202507
   * https://github.com/up1/workshop-testing-with-js-stack
     * VueJS
     * NodeJS
