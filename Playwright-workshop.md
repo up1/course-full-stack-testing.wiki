@@ -37,7 +37,7 @@ use: {
 
 ## Step 4 :: Generate test script with Recorder
 
-### Test generator
+### [Test generator](https://playwright.dev/docs/codegen)
 ```
 $npx playwright codegen <target system>
 ```
