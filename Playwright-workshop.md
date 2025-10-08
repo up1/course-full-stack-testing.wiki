@@ -48,4 +48,5 @@ $npx playwright codegen <target system>
 
 
 ## References
+* https://github.com/up1/workshop-playwright
 * https://github.com/up1/workshop-playwright-2025
