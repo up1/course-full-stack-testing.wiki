@@ -35,5 +35,12 @@ use: {
   },
 ```
 
+## Step 4 :: Write test cases
+
+### Test generator
+```
+$npx playwright codegen <target system>
+```
+
 ## References
 * https://github.com/up1/workshop-playwright-2025
