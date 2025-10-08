@@ -35,12 +35,17 @@ use: {
   },
 ```
 
-## Step 4 :: Write test cases
+## Step 4 :: Generate test script with Recorder
 
 ### Test generator
 ```
 $npx playwright codegen <target system>
 ```
+
+## Step 5 :: Write your test case
+* Use test id
+* Page object pattern
+
 
 ## References
 * https://github.com/up1/workshop-playwright-2025
