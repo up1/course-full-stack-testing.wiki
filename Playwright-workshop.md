@@ -45,6 +45,7 @@ $npx playwright codegen <target system>
 ## Step 5 :: Write your test case
 * Use test id
 * Page object pattern
+* [Visual testing](https://playwright.dev/docs/test-snapshots)
 
 
 ## References
