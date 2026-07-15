@@ -37,6 +37,9 @@
 * Performance testing
   * [Working with Grafana K6](https://github.com/up1/demo-k6-prometheus-grafana)
 ## Past workshop
+* 2026
+  * https://github.com/up1/workshop-full-stack-testing-20260605
+  * https://github.com/up1/workshop-fullstack-react-nestjs-postgresql
 * 2025
   * https://github.com/up1/demo-web-testing-20250514
   * https://github.com/up1/demo-swpark20250515
