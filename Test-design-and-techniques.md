@@ -10,3 +10,4 @@
     * Tests how the software moves between different states
   * Use Case Testing
     * Designs tests based on how users will interact with the system
+* [Design test cases](https://github.com/up1/course-effective-software-testing/wiki/Workshop-::-Design-test-case)
