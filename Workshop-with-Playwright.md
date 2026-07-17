@@ -3,6 +3,8 @@
 * Playwright MCP
 * Playwright CLI
 
+## Good test
+* FIRST + U
 
 ## Initial project
 ```
@@ -25,6 +27,26 @@ $npx playwright test --ui
 * Browser
 * Parallel
 * Worker
+
+## Readtable test cases
+* https://playwright.dev/docs/api/class-test#test-step
+```
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await test.step('Log in', async () => {
+    // ...
+  });
+
+  await test.step('Outer step', async () => {
+    // ...
+    // You can nest steps inside each other.
+    await test.step('Inner step', async () => {
+      // ...
+    });
+  });
+});
+```
 
 
 
