@@ -26,6 +26,7 @@ $npx playwright test --ui
 ## Report
 * https://playwright.dev/docs/test-reporters
 * https://allurereport.org/
+* https://allurereport.org/docs/playwright/
 * https://github.com/mxschmitt/awesome-playwright?tab=readme-ov-file#reporters
 
 Config in file `playwright.config.ts`
