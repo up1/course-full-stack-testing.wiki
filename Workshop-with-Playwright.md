@@ -21,6 +21,11 @@ $npx playwright test --headed
 $npx playwright test --ui
 ```
 
+## Configurations
+* Browser
+* Parallel
+* Worker
+
 
 
 ## Report
@@ -35,6 +40,16 @@ reporter: [
     ['html', { open: 'never' }],
     ['list'],
     ['junit', { outputFile: 'test-results/results.xml' }],
-    ['./extent-reporter.ts']
+    ['./extent-reporter.ts'],
+    ["allure-playwright"]
   ],
+```
+
+### Allure report
+```
+$npm install --save-dev @playwright/test allure-playwright
+$npx playwright test
+
+$allure generate
+$allure open
 ```
