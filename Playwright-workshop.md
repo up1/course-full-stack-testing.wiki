@@ -6,7 +6,7 @@
 $npm init playwright@latest 
 ```
 
-### Generate folder `./cypress`
+### Generate folders and files
 * tests/
 * playwright.config.js/ts
 
